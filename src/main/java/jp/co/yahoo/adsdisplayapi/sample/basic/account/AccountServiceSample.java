@@ -4,14 +4,14 @@
 package jp.co.yahoo.adsdisplayapi.sample.basic.account;
 
 import jp.co.yahoo.adsdisplayapi.sample.util.ApiUtils;
-import jp.co.yahoo.adsdisplayapi.v20.api.AccountServiceApi;
-import jp.co.yahoo.adsdisplayapi.v20.model.Account;
-import jp.co.yahoo.adsdisplayapi.v20.model.AccountServiceAutoTaggingEnabled;
-import jp.co.yahoo.adsdisplayapi.v20.model.AccountServiceDeliveryStatus;
-import jp.co.yahoo.adsdisplayapi.v20.model.AccountServiceOperation;
-import jp.co.yahoo.adsdisplayapi.v20.model.AccountServiceSelector;
-import jp.co.yahoo.adsdisplayapi.v20.model.AccountServiceStatus;
-import jp.co.yahoo.adsdisplayapi.v20.model.AccountServiceType;
+import jp.co.yahoo.adsdisplayapi.v21.api.AccountServiceApi;
+import jp.co.yahoo.adsdisplayapi.v21.model.Account;
+import jp.co.yahoo.adsdisplayapi.v21.model.AccountServiceAutoTaggingEnabled;
+import jp.co.yahoo.adsdisplayapi.v21.model.AccountServiceDeliveryStatus;
+import jp.co.yahoo.adsdisplayapi.v21.model.AccountServiceOperation;
+import jp.co.yahoo.adsdisplayapi.v21.model.AccountServiceSelector;
+import jp.co.yahoo.adsdisplayapi.v21.model.AccountServiceStatus;
+import jp.co.yahoo.adsdisplayapi.v21.model.AccountServiceType;
 
 /**
  * example AccountService operation.

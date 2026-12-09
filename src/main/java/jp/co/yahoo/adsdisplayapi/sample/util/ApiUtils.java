@@ -3,7 +3,7 @@
  */
 package jp.co.yahoo.adsdisplayapi.sample.util;
 
-import jp.co.yahoo.adsdisplayapi.v20.AdsApiClient;
+import jp.co.yahoo.adsdisplayapi.v21.AdsApiClient;
 
 import java.util.Optional;
 import java.util.ResourceBundle;
